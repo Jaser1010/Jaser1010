@@ -14,7 +14,7 @@ I build backend services the way they're meant to ship: clean layer boundaries, 
 
 ### Featured work
 
-**SocialPlus API** — social platform backend · [code](https://github.com/Jaser1010/SocialPluse)
+**SocialPlus API** — social platform backend · [code](https://github.com/Jaser1010/SocialPlus)
 
 Profiles, posts, follows, comments, bookmarks, notifications, full-text search and safety controls (block / mute / report) across a six-project Clean Architecture solution.
 Redis fan-out feed with pagination that survives past the cached window · transactional outbox for background jobs · PostgreSQL `tsvector` search · idempotency keys · health checks and structured logging via Serilog/Seq · integration tests against **real PostgreSQL and Redis through Testcontainers**.

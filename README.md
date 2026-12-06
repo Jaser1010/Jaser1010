@@ -1,54 +1,57 @@
-# Hi, I'm Jaser Kasim
+<div align="center">
 
-**Junior .NET backend developer.** I build REST APIs with ASP.NET Core, EF Core and PostgreSQL/SQL Server, and I care about clean boundaries, caching and database design over framework trivia.
+<img src="assets/banner.svg" alt="Jaser Kasim — Backend .NET Engineer. ASP.NET Core, PostgreSQL, Redis." width="100%">
 
-**Available for contract, part-time and project work.** Remote, UTC+2 (Cairo). I deliver in fixed-scope cycles with clear handover dates.
+Cairo, Egypt (UTC+2) · B.E. Computer Engineering, Nile University · **Open to junior backend roles and contract work**
 
----
+[Portfolio](https://jaser1010.github.io/jaserverse/) · [LinkedIn](https://www.linkedin.com/in/jaser-kasim-j1k2/) · [LeetCode](https://leetcode.com/u/Jaser_Kasim/) · [jaserosama4@gmail.com](mailto:jaserosama4@gmail.com)
 
-### Stack
-
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET%2010-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-Also working with: EF Core, Dapper, SignalR, Hangfire, AutoMapper, Clean/Onion Architecture, JWT auth, xUnit + Testcontainers, Python, Angular basics.
+</div>
 
 ---
+
+I build backend services the way they're meant to ship: clean layer boundaries, a schema I can defend, caching where it actually pays, and tests that run against real infrastructure. My graduation project (A+) graded handwritten exams with Gemini vision and agreed with human markers 90%+ of the time. Right now I'm building an MCP server on top of my social platform API.
 
 ### Featured work
 
-| Project | What it does | Stack |
-|---|---|---|
-| [SocialPlus](https://github.com/Jaser1010/SocialPluse) | Social platform API: profiles, posts, follows, fan-out feed, real-time notifications, full-text search | .NET 10, Clean Architecture, PostgreSQL, Redis, SignalR, Hangfire, Docker, xUnit + Testcontainers |
-| [E-Commerce.Web](https://github.com/Jaser1010/E-Commerce.Web) | Product and order APIs with caching and specification-based querying | ASP.NET Core, EF Core, SQL Server, Redis |
-| [gym-management-system](https://github.com/Jaser1010/gym-management-system) | Full-stack gym admin: members, trainers, plans, sessions, billing | ASP.NET Core MVC, EF Core, SQL Server |
-| [Qayyim](https://jaser1010.github.io/jaserverse/) | Graduation project: automated grading of handwritten exams using OCR and LLMs, validated against human marking | Python, OCR, LLM, SQL, .NET backend |
+**SocialPlus API** — social platform backend · [code](https://github.com/Jaser1010/SocialPluse)
 
----
+Profiles, posts, follows, comments, bookmarks, notifications, full-text search and safety controls (block / mute / report) across a six-project Clean Architecture solution.
+Redis fan-out feed with pagination that survives past the cached window · transactional outbox for background jobs · PostgreSQL `tsvector` search · idempotency keys · health checks and structured logging via Serilog/Seq · integration tests against **real PostgreSQL and Redis through Testcontainers**.
+`.NET 10` `EF Core` `PostgreSQL` `Redis` `SignalR` `JWT` `Docker`
 
-### Training and certifications
+**E-Commerce API** — catalog, baskets, orders, payments · [code](https://github.com/Jaser1010/E-Commerce.Web)
 
-- **Route Academy**, Back-End Development Diploma (.NET), Apr 2025
-- **A2SV** (Africa to Silicon Valley), software engineering program, 2024 to 2025
-- **Nile University**, B.E. Computer Engineering, graduated Jan 2026
-- **EF SET English, C1 (62/100)**, Feb 2026
+Specification-pattern querying for filtering, sorting and paging; a `[RedisCache]` action filter that makes response caching declarative; Unit of Work over a generic repository; Stripe payment intents; RFC 7807 `ProblemDetails` on every error path.
+`.NET` `Onion Architecture` `SQL Server` `Redis` `Stripe`
 
----
+**Gym Management System** — day-to-day operations for a gym · [code](https://github.com/Jaser1010/gym-management-system)
 
-### Numbers that are true today
+Members, trainers, plans, memberships, sessions, bookings and health records, with role-based access for Admin / Trainer / Member on a strict Presentation / BLL / DAL split.
+`.NET` `ASP.NET Core MVC` `EF Core` `SQL Server` `Bootstrap`
 
-- 33 public repositories
-- 481 problems solved on LeetCode
-- 500+ algorithm problems across LeetCode and Codeforces during A2SV
+**Qayyim** — automated exam grading · graduation project, **A+** · [case study](https://jaser1010.github.io/jaserverse/)
 
----
+Scanned answer sheets in, scored and annotated results out. Gemini reads the PDF directly — no OCR stage — with a JSON-Schema-constrained response re-validated on my side, queued workers with retries, and S3 storage. **90%+ agreement with human markers across 1,000+ submissions.**
+`Java 21` `Spring Boot` `PostgreSQL` `Flyway` `Gemini` `Next.js` — backend mid-migration from Next.js/Prisma/MySQL
 
-### Elsewhere
+### Currently building
 
-[Portfolio](https://jaser1010.github.io/jaserverse/) · [LinkedIn](https://www.linkedin.com/in/jaser-kasim-j1k2/) · [LeetCode](https://leetcode.com/Jaser_Kasim/) · jaserosama4@gmail.com
+- **SocialPlus-MCP** — an MCP server exposing SocialPlus to AI clients on the official MCP C# SDK v2. Adapter only: tools call the API and never duplicate business logic.
+- **Qayyim backend migration** — Spring Boot 4, PostgreSQL, Flyway migrations, Spring Modulith.
+
+### Toolbox
+
+| | |
+|---|---|
+| **Core** | C# · .NET 10 · ASP.NET Core Web API & MVC · EF Core · LINQ · SQL Server · PostgreSQL · Redis |
+| **Production** | Clean/Onion Architecture · Redis caching · Outbox and background jobs · SignalR · JWT & Identity · Docker Compose · Serilog · Scalar/OpenAPI |
+| **Testing** | xUnit · FluentAssertions · WebApplicationFactory · Testcontainers |
+| **Also** | Dapper · AutoMapper · FluentValidation · Hangfire · Python (OpenCV) · Java · TypeScript · Git |
+
+### Background
+
+- **2025** — Back-End Trainee, Route (Giza): ASP.NET Core APIs with JWT and role-based authorization across 20+ endpoints.
+- **Jun 2024 – Jun 2025** — Software Engineering Trainee, A2SV (remote): 500+ algorithm problems across LeetCode and Codeforces.
+- **2021 – Jan 2026** — B.E. Computer Engineering, Nile University; graduation project graded A+.
+- **398** problems solved on LeetCode · 100 Days badge, 2025.

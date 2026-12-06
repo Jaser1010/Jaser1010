@@ -4,7 +4,15 @@
 
 Cairo, Egypt (UTC+2) · B.E. Computer Engineering, Nile University · **Open to junior backend roles and contract work**
 
-[Portfolio](https://jaser1010.github.io/jaserverse/) · [LinkedIn](https://www.linkedin.com/in/jaser-kasim-j1k2/) · [LeetCode](https://leetcode.com/u/Jaser_Kasim/) · [jaserosama4@gmail.com](mailto:jaserosama4@gmail.com)
+<p>
+  <a href="https://jaser1010.github.io/jaserverse/"><img src="assets/icons/portfolio.svg" width="20" height="20" alt="" align="absmiddle"> Portfolio</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/jaser-kasim-j1k2/"><img src="assets/icons/linkedin.svg" width="20" height="20" alt="" align="absmiddle"> LinkedIn</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://leetcode.com/u/Jaser_Kasim/"><img src="assets/icons/leetcode.svg" width="20" height="20" alt="" align="absmiddle"> LeetCode</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:jaserosama4@gmail.com"><img src="assets/icons/mail.svg" width="20" height="20" alt="" align="absmiddle"> jaserosama4@gmail.com</a>
+</p>
 
 </div>
 
